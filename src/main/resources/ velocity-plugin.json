@@ -1,0 +1,10 @@
+{
+  "id": "watutverfix",
+  "name": "WatutVerFix",
+  "version": "0.1",
+  "description": "Fix watut:nbt format mismatch between 1.20.1 and 1.20.2+",
+  "url": "https://github.com/Linking-ET/WatutVerFix",
+  "authors": ["xiaochen"],
+  "main": "let.xiaochen.watutverfix.WatutVerFix",
+  "dependencies": []
+}
